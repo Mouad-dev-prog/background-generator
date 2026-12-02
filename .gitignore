@@ -1,0 +1,7 @@
+#Fichiers system à ignorer
+.env
+#IDE et éditeurs
+.vscode/
+.ides/
+#Node.js / projet js
+node_modules/

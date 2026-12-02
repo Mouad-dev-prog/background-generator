@@ -1,0 +1,21 @@
+body{
+    text-align: center;
+    font-weight: 100;
+    color: aliceblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: linear-gradient(to right, #ff005d, #00b4cc);
+
+}
+h1{
+    font-size: 2.8em;
+}
+h3{
+    font-size: 2.3em;
+}
+p{
+    font-size: 1.8em;
+}
+input{
+    width: 128px;
+    height: 40px;
+}
